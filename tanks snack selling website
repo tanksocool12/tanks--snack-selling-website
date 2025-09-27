@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snack Shop</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>🍭 Snack Shop</h1>
+    <p>Order your favorite snacks and pick them up in person!</p>
+  </header>
+
+  <main>
+    <!-- Order Form -->
+    <section id="order-section">
+      <h2>Place Your Order</h2>
+      <form id="order-form">
+        <label for="customerName">Your Name:</label>
+        <input type="text" id="customerName" required>
+
+        <h3>Snacks</h3>
+        <div class="snack">
+          <label>Zebra Cakes ($1)</label>
+          <input type="number" min="0" value="0" id="zebra">
+        </div>
+        <div class="snack">
+          <label>Monster Energy ($2)</label>
+          <input type="number" min="0" value="0" id="monster">
+        </div>
+        <div class="snack">
+          <label>Alani ($2)</label>
+          <input type="number" min="0" value="0" id="alani">
+        </div>
+        <div class="snack">
+          <label>Skittles ($2)</label>
+          <input type="number" min="0" value="0" id="skittles">
+        </div>
+        <div class="snack">
+          <label>M&Ms ($2)</label>
+          <input type="number" min="0" value="0" id="mms">
+        </div>
+        <div class="snack">
+          <label>Takis ($2)</label>
+          <input type="number" min="0" value="0" id="takis">
+        </div>
+        <div class="snack">
+          <label>Candy Bags ($1)</label>
+          <input type="number" min="0" value="0" id="candy">
+        </div>
+
+        <button type="submit">Submit Order</button>
+      </form>
+    </section>
+
+    <!-- Orders List -->
+    <section id="orders-section">
+      <h2>All Orders</h2>
+      <ul id="orders-list"></ul>
+    </section>
+  </main>
+</body>
+</html>
